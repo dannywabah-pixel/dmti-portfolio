@@ -1,87 +1,55 @@
-# DMTI — Distributed Merchant Trading Infrastructure
+# DannyTech — Engineering Portfolio
 
-## Overview
+**Daniel Oko Wabah | DannyTech**  
+Systems • Software • Infrastructure • Technical Operations
 
-DMTI is a resilient, modular transactional system designed to demonstrate stable backend architecture, runtime safety, and operational discipline in distributed environments.
-
-This repository includes a production-style system and a single-page engineering portfolio that documents its structure and operational state.
-
----
-
-## Purpose
-
-The goal of DMTI is not feature complexity, but system reliability.
-
-It focuses on:
-
-- Runtime stability under failure conditions
-- Clear architectural boundaries
-- Safe execution and recovery patterns
-- Observability and controlled behavior
-- Transactional integrity
-
----
-
-## System Architecture
-
-DMTI is structured into layered components:
-
-- Transport Layer (Telegram interface)
-- Application Layer (Business logic)
-- Execution Layer (Transactional operations)
-- Infrastructure Layer (Redis, DB, caching)
-- Runtime Layer (boot, shutdown, orchestration)
-
-Each layer operates with strict responsibility separation.
-
----
+This repository contains the public portfolio website for DannyTech. It presents selected engineering projects, practical capabilities, role alignment and technical services.
 
 ## Portfolio
 
-A static engineering portfolio is included in:
+- **Website:** Enable GitHub Pages for this repository to publish the static site.
+- **GitHub profile:** https://github.com/dannywabah-pixel
+- **Primary public project reference:** DMTI portfolio and architecture presentation.
 
+## Featured project references
 
-It presents:
+| Project | Area | Portfolio status |
+|---|---|---|
+| DMTI Trading Infrastructure | Event-driven backend, transaction lifecycle, recovery and observability | In development; operational readiness must be verified separately |
+| AEGIS Audit | Repository governance and evidence-based audit design | Design stage |
+| DMTI Launchpad | Solana launch lifecycle and reconciliation design | Proposed |
+| DannyTech Spot Agent | SOL/BTC market-data and paper-execution learning project | Experimental |
+| Linux, Docker and deployment labs | Linux administration and container fundamentals | Learning lab |
+| Networking and CCTV | Installation support and technical troubleshooting | Service area; add project-specific evidence before claiming completed engagements |
 
-- System overview
-- Architecture explanation
-- Technology stack
-- Operational status
-- Engineering philosophy
+## Technology areas
 
----
+JavaScript, Node.js, PostgreSQL, Supabase, Redis, Linux/Ubuntu/WSL, Bash, Docker, Git and GitHub. These are presented as areas of practical work and development, not as claims of expert-level proficiency.
 
-## Tech Stack
+## Evidence policy
 
-- Node.js
-- Redis
-- PostgreSQL
-- Telegram Bot API
-- PM2
-- GitHub
-- Ubuntu / WSL
+The portfolio distinguishes implemented work, active development, design proposals and learning exercises. A design diagram is not proof of a deployed service. A running container is not proof that an application is healthy. Paper-trading results are not evidence of live trading performance.
 
----
+Do not publish private repository content, credentials, customer information, personal data or operational screenshots without explicit review and authorization.
 
-## Current Status
+## Local preview
 
-- Architecture: Complete
-- Runtime Resilience: Complete
-- Telegram Integration: Operational
-- Redis Stability: Stabilized
-- System Certification: In Progress
+Open `index.html` in a browser, or run a simple local static server from the repository root:
 
----
+```bash
+python3 -m http.server 8000
+```
 
-## Engineering Philosophy
+Then visit `http://localhost:8000`.
 
-- Stability over complexity
-- Evidence over assumptions
-- Validation over refactoring
-- Operational trust over feature expansion
+## Next evidence to add
 
----
+- Sanitized screenshots of actual interfaces and test output.
+- Public, reviewable repositories for projects approved for disclosure.
+- Reproducible setup instructions and test commands.
+- Approved networking/CCTV project photos with scope and handover details.
+- A verified professional contact channel.
 
 ## License
 
-This project is intended for engineering demonstration and system design exploration.
+No license is currently granted for reuse. Contact the repository owner for permission.
