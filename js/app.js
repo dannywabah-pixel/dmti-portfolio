@@ -1,8 +1,8 @@
 (() => {
   const topbar = document.querySelector('.topbar');
-  const toggle = document.querySelector('.topbar__toggle');
-  const nav = document.querySelector('.topbar__nav');
-  const navLinks = Array.from(document.querySelectorAll('.topbar__nav a[href^="#"]'));
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
